@@ -2222,15 +2222,15 @@ footer p {
 
 /* Compact Floating Food Menu Card */
 .food-menu-card {
-    flex: 0 0 180px;
+    flex: 0 0 215px;
     scroll-snap-align: start;
     background: #202020;
     border: 1.5px solid rgba(201, 162, 75, 0.3);
-    border-radius: 16px;
+    border-radius: 14px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    padding: 10px;
+    padding: 8px 10px;
     text-align: center;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
     transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.35s ease, box-shadow 0.35s ease;
@@ -2271,15 +2271,15 @@ footer p {
 
 .food-card-badge {
     position: absolute;
-    top: 14px;
-    right: 14px;
+    top: 10px;
+    right: 10px;
     z-index: 5;
-    font-size: 0.65rem;
+    font-size: 0.60rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.5px;
-    padding: 3px 8px;
-    border-radius: 12px;
+    padding: 2px 7px;
+    border-radius: 10px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.7);
 }
 
@@ -2310,10 +2310,10 @@ footer p {
 
 .food-card-img-box {
     width: 100%;
-    aspect-ratio: 1 / 1;
-    border-radius: 10px;
+    height: 120px;
+    border-radius: 9px;
     overflow: hidden;
-    margin-bottom: 8px;
+    margin-bottom: 5px;
     border: 1.5px solid rgba(201, 162, 75, 0.25);
     background: radial-gradient(circle at center, rgba(201, 162, 75, 0.08) 0%, rgba(13, 13, 13, 0.95) 70%);
     position: relative;
@@ -2355,7 +2355,7 @@ footer p {
     align-items: center;
     justify-content: space-between;
     flex: 1;
-    gap: 4px;
+    gap: 2px;
 }
 
 .food-title {
@@ -2451,8 +2451,12 @@ footer p {
         border-radius: 20px;
     }
     .food-menu-card {
-        flex: 0 0 145px;
-        padding: 8px;
+        flex: 0 0 165px;
+        padding: 7px 8px;
+    }
+    .food-card-img-box {
+        height: 95px;
+        margin-bottom: 4px;
     }
     .food-title {
         font-size: 0.86rem;
@@ -2905,6 +2909,12 @@ footer p {
 
 .compact-grid .food-menu-card.hidden {
     display: none !important;
+}
+
+.compact-grid .food-card-img-box {
+    height: auto;
+    aspect-ratio: 1 / 1;
+    margin-bottom: 8px;
 }
 
 .compact-grid .food-title {
@@ -3361,279 +3371,23 @@ footer p {
     touch-action: pan-x pan-y !important;
 }
 
-/* ============================================================
-   DIWALI FESTIVAL THEME STYLES (DARK THEME - দীপাবলি ও কালীপূজা)
-   Optimized for All Devices: Desktop, iPhone & Low-End Android
-   ============================================================ */
-
-/* Preloader Diya Enhancement */
-.preloader-diya-glow {
-    font-size: 3rem;
-    margin-bottom: 8px;
-    animation: diyaPulseGlow 1.8s infinite ease-in-out;
-    filter: drop-shadow(0 0 12px #ffb300);
-    will-change: transform;
-}
-
-.preloader-subtitle {
-    font-family: 'Hind Siliguri', 'Outfit', sans-serif;
-    color: #ffca28;
-    font-size: 1.1rem;
-    font-weight: 600;
-    margin-top: 6px;
-    letter-spacing: 0.5px;
-    text-shadow: 0 0 10px rgba(255, 202, 40, 0.6);
-}
-
-@keyframes diyaPulseGlow {
-    0%, 100% { transform: scale(1) translateZ(0); filter: drop-shadow(0 0 10px #ff9100); }
-    50% { transform: scale(1.12) translateZ(0); filter: drop-shadow(0 0 20px #ffd700); }
-}
-
-/* Hanging Festive Toran & Lanterns */
-.diwali-hanging-toran {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 44px;
-    z-index: 1001;
-    pointer-events: none;
-    overflow: hidden;
-    transform: translateZ(0);
-}
-
-.toran-string {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 3px;
-    background: linear-gradient(90deg, #ff9100, #ffd700, #ff3d00, #ffd700, #ff9100);
-    box-shadow: 0 2px 6px rgba(255, 215, 0, 0.5);
-}
-
-.toran-items {
-    display: flex;
-    justify-content: space-around;
-    align-items: flex-start;
-    padding: 0 10px;
-    width: 100%;
-}
-
-.toran-items span {
-    display: inline-block;
-    transform-origin: top center;
-    font-size: 1.25rem;
-    filter: drop-shadow(0 2px 5px rgba(255, 150, 0, 0.6));
-    will-change: transform;
-}
-
-.toran-lantern { animation: toranSway 3.2s infinite ease-in-out; }
-.toran-diya { animation: toranSway 2.8s infinite ease-in-out reverse; }
-.toran-flower { animation: toranSway 3.6s infinite ease-in-out; font-size: 1rem; }
-
-.tl1 { animation-delay: 0s; position: relative; left: -42px; top: -3px; }
-.td1 { animation-delay: 0.4s; }
-.tf1 { animation-delay: 0.8s; }
-.tl2 { animation-delay: 1.2s; }
-.td2 { animation-delay: 1.6s; }
-.tf2 { animation-delay: 0.3s; }
-.tl3 { animation-delay: 0.9s; }
-.td3 { animation-delay: 1.4s; }
-.tl4 { animation-delay: 0.2s; }
-
-@keyframes toranSway {
-    0%, 100% { transform: rotate(-8deg) translateZ(0); }
-    50% { transform: rotate(8deg) translateZ(0); }
-}
-
-/* Diwali Header Text (Dark Theme - Royal Gold Shimmer) */
+/* Header Middle Text Styling - High Contrast for Dark Theme */
+.rath-yatra-header-text,
 .diwali-header-text {
-    font-family: 'Hind Siliguri', 'Playfair Display', serif !important;
+    font-family: 'Playfair Display', 'Outfit', sans-serif !important;
     font-size: 1.25rem !important;
-    font-weight: 700 !important;
+    font-weight: 800 !important;
     color: #FFE082 !important;
-    background: linear-gradient(90deg, #FFE082 0%, #FFB300 40%, #FFF8E1 60%, #FF9100 100%) !important;
+    background: linear-gradient(90deg, #FFF3B0 0%, #FFD700 40%, #FFF8E7 60%, #FFA500 100%) !important;
     -webkit-background-clip: text !important;
     -webkit-text-fill-color: transparent !important;
-    filter: drop-shadow(0 0 8px rgba(255, 179, 0, 0.6));
-    letter-spacing: 0.5px;
-}
-
-/* Hero Section Diwali Additions */
-#diwali-fireworks-canvas {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 2;
-    pointer-events: auto;
-    cursor: crosshair;
-    contain: strict;
-}
-
-.hero-diwali-badge {
-    position: absolute;
-    bottom: 22px;
-    left: 50%;
-    transform: translateX(-50%) translateZ(0);
-    z-index: 3;
-    background: rgba(20, 6, 32, 0.92);
-    border: 1.5px solid rgba(255, 215, 0, 0.6);
-    border-radius: 30px;
-    padding: 6px 18px;
-    font-family: 'Hind Siliguri', 'Outfit', sans-serif;
-    color: #ffeb3b;
-    font-size: 0.88rem;
-    font-weight: 600;
-    letter-spacing: 0.8px;
-    white-space: nowrap;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5), 0 0 12px rgba(255, 215, 0, 0.3);
-    pointer-events: none;
-    animation: badgeFloat 3.5s infinite ease-in-out;
-}
-
-.sparkle-star {
-    color: #ff9100;
-    margin: 0 4px;
-    display: inline-block;
-}
-
-@keyframes badgeFloat {
-    0%, 100% { transform: translateX(-50%) translateY(0) translateZ(0); }
-    50% { transform: translateX(-50%) translateY(-5px) translateZ(0); }
-}
-
-/* Interactive Diya Bar along bottom of the screen */
-.diwali-diya-bar {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 38px;
-    z-index: 9980;
-    display: flex;
-    justify-content: space-around;
-    align-items: flex-end;
-    padding: 0 15px 4px 15px;
-    pointer-events: none;
-    background: linear-gradient(to top, rgba(16, 5, 25, 0.85) 0%, rgba(16, 5, 25, 0) 100%);
-    contain: layout paint;
-}
-
-.interactive-diya-item {
-    pointer-events: auto;
-    cursor: pointer;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    transition: transform 0.2s ease-out;
-    user-select: none;
-    will-change: transform;
-}
-
-.interactive-diya-item:hover {
-    transform: scale(1.25) translateY(-3px) translateZ(0);
-}
-
-.diya-flame {
-    width: 10px;
-    height: 15px;
-    background: radial-gradient(circle at 50% 80%, #fff 0%, #ffd700 45%, #ff4500 85%, transparent 100%);
-    border-radius: 50% 50% 25% 25% / 70% 70% 30% 30%;
-    box-shadow: 0 0 8px #ff9100, 0 -2px 6px #ffd700;
-    animation: diyaFlameFlicker 0.2s infinite alternate ease-in-out;
-    transform-origin: bottom center;
-    transition: opacity 0.3s ease, transform 0.3s ease;
-    will-change: transform, opacity;
-}
-
-.diya-pot {
-    width: 22px;
-    height: 9px;
-    background: linear-gradient(180deg, #d84315 0%, #bf360c 100%);
-    border-radius: 0 0 14px 14px;
-    border-top: 1.5px solid #ffca28;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
-}
-
-.interactive-diya-item.unlit .diya-flame {
-    opacity: 0;
-    transform: scale(0.2);
-}
-
-@keyframes diyaFlameFlicker {
-    0% { transform: scale(1) rotate(-1deg) translateZ(0); }
-    100% { transform: scale(1.06, 0.95) rotate(1.5deg) translateZ(0); }
+    filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.6)) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.8)) !important;
+    letter-spacing: 1px !important;
 }
 
 @media (max-width: 768px) {
-    .diwali-diya-bar {
-        height: 30px;
-        padding-bottom: 2px;
-    }
-    .interactive-diya-item:nth-child(n+7) {
-        display: none !important;
-    }
-    .diya-flame {
-        width: 8px;
-        height: 12px;
-    }
-    .diya-pot {
-        width: 17px;
-        height: 7px;
-    }
-}
-/* Sparkler Cursor Trail Particle (Desktop only) */
-.diwali-sparkler-dot {
-    position: fixed;
-    pointer-events: none;
-    border-radius: 50%;
-    z-index: 10005;
-    animation: sparklerFade 0.55s forwards linear;
-    will-change: transform, opacity;
-}
-
-@keyframes sparklerFade {
-    0% { transform: translate(0, 0) scale(1) translateZ(0); opacity: 1; }
-    100% { transform: translate(var(--tx, 0), var(--ty, 0)) scale(0) translateZ(0); opacity: 0; }
-}
-
-/* Mobile Optimizations */
-@media (max-width: 768px) {
+    .rath-yatra-header-text,
     .diwali-header-text {
-        font-size: 0.92rem !important;
-    }
-    .diwali-hanging-toran {
-        height: 36px;
-    }
-    .tl1 {
-        left: -14px;
-        top: -2px;
-    }
-    .toran-items span {
-        font-size: 1rem;
-    }
-    .hero-diwali-badge {
-        font-size: 0.72rem;
-        padding: 4px 12px;
-        bottom: 10px;
-    }
-    .diwali-diya-bar {
-        height: 30px;
-        padding-bottom: 2px;
-    }
-    .diya-flame {
-        width: 8px;
-        height: 12px;
-    }
-    .diya-pot {
-        width: 17px;
-        height: 7px;
-    }
-    .preloader-diya-glow,
-    .diwali-header-text {
-        filter: none !important;
+        font-size: 0.95rem !important;
     }
 }
